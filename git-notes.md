@@ -1,0 +1,5 @@
+- Git status: checks the status of a file, whether it was modified, added or pushed up into the Github repo
+- Git add: adding the modifications of the file to the local repo
+- Git status again to make sure that the file is showing that the modifications were added to the local folder before commiting and pushing up to the Github repo. 
+- Git commit: Sealing those modifications/changes to those files so they can be updated 
+- Git push: pushing the saved modifications/changes up to the public or private Github account 

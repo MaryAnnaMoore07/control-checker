@@ -2,5 +2,8 @@ control_id,name,framework,status
 AC-01,Each user has a unique account,SOC 2,pass
 AC-02,MFA enabled for admin accounts,SOC 2,fail
 AC-03,Inactive accounts disabled after 90 days,SOC 2,pass
+AT-01,Security awareness training provided to employees,SOC 2,pass
+AT-02,Regular security updates applied to all systems,SOC 2,pass
+CA-01,Regular risk assessments conducted,SOC 2,fail
 CM-01,Operating systems patched monthly,SOC 2,fail
 BK-01,Workstation backups run weekly,SOC 2,pass

@@ -1,9 +1,15 @@
 import csv
+import sys
+
+if len(sys.argv) > 1:
+    filename = sys.argv[1]
+else:
+    filename = "controls.csv"
 
 passed = 0
 failed = 0
 
-with open("controls.csv", newline="") as f:
+with open(filename, newline="") as f:
     reader = csv.DictReader(f)
     for row in reader:
         if row["status"] == "pass":

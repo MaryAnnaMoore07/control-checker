@@ -1,0 +1,23 @@
+name: Control check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Good file should pass
+        run: python check_controls.py tests/all_pass.csv
+      - name: Bad file should fail
+        run: |
+          if python check_controls.py tests/has_failure.csv; then
+            echo "Expected a failure but the checker passed"
+            exit 1
+          fi

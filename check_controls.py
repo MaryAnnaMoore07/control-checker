@@ -20,3 +20,6 @@ with open(filename, newline="") as f:
 
 total = passed + failed
 print(f"{passed} of {total} controls passing")
+
+if failed > 0:
+    sys.exit(1)

@@ -4,7 +4,7 @@
 - Git push: pushing the saved modifications/changes up to my GitHub repo.
 - Git switch: switches between the branches that you have created. It allows you to be able to modify the practice branch with the main branch once its ready for production.
 - Git merge: combines one branch's changes into another, such as a finished branch into main. On GitHub I do this through a PR. 
-- Git restore <file>: disregards my unsaved/uncommitted changes in that file and puts it back to its last committed version. This can't be undone.  
+- Git restore <file>: disgards my unsaved/uncommitted changes in that file and puts it back to its last committed version. This can't be undone.  
 - Git reset --soft HEAD~1: this one keeps the changes that are made but undoes the commit as a whole. For commits that haven't been pushed yet but that have been created.  
 - Git revert HEAD: makes a new commit that reverses an old one, without rewriting history. Safe for commits already pushed to GitHub.
 - Git pull: This downloads new work from GitHub and updates your local branch.
@@ -23,4 +23,4 @@
 
 ## Branch protection
 - It stops me from merging unless the PR came through the check and the check job passed. It also blocks direct pushes to main.
-- Why it matters: A failing check can't be merged by accident, so main always has code that passed its tests. It also leaves a record for audits..
+- Why it matters: A failing check can't be merged by accident, so main always has code that passed its tests. It also leaves a record for audits.

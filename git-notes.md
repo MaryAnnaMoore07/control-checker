@@ -23,4 +23,4 @@
 
 ## Branch protection
 - It stops me from merging unless the PR came through the check and the check job passed. It also blocks direct pushes to main.
-- Why it matters: A failing check can't be merged by accident, so main always has code that passed its tests. It also leaves a record for audits. 
+- Why it matters: A failing check can't be merged by accident, so main always has code that passed its tests. It also leaves a record for audits..
